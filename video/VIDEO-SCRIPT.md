@@ -1,0 +1,3 @@
+# Your 60-second video
+
+Every cricket fan knows the 'nervous nineties'—the idea that batters suddenly freeze up and get out more often when they're between 90 and 99, right before a century. Before looking at any data, I guessed I was 65% sure it's real. To test it, I built a probability model looking at dismissals per 100 balls across score brackets, comparing the 80s to the 90s with 95% credible intervals, and saved a locked test set for the end. My interactive site lets you toggle between the training data and the locked test set to see the exact jump—and how much uncertainty is actually left once you account for sample size. Check out the site to explore the numbers!
